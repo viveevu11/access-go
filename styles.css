@@ -49,7 +49,7 @@ header {
 
 .header__logo,
 .header__section,
-.greeting__text, .trip__text, .time__text, .location__text {
+.greeting__text, .trip__text, .time__text, .location__text, .nav__link {
   line-height: 0.9;
 }
 
@@ -71,10 +71,10 @@ MAIN
 */
 
 main {
-  padding: 24px;
+  padding: 12px 24px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
 }
 
 .greeting__text, a {
@@ -87,6 +87,7 @@ main {
   align-items: center;
   min-height: 48px;
   width: 100%;
+  border-radius: 12px;
 }
 
 .plan__button {
@@ -94,7 +95,6 @@ main {
   border: none;
   text-decoration: none;
   color: white;
-  border-radius: 12px;
 }
 
 .trip__card {
@@ -116,4 +116,52 @@ main {
 
 .time__text {
   font-weight: 400;
+}
+
+.stop__button {
+  border: 2px solid #017C70;
+  text-decoration: none;
+  color: black;
+}
+
+.help__button {
+  border: 2px solid #142F5B;
+  text-decoration: none;
+  color: black;
+}
+
+/*
+
+FOOTER
+
+*/
+
+nav {
+  background-color: #142F5B;
+  width: 100%;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+}
+
+.nav__list {
+  display: flex;
+  list-style: none;
+  justify-content: space-between;
+  padding: 12px 24px
+}
+
+.nav__link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  font-size: 28px;
+  width: 100%;
+}
+
+.link__img {
+  width: 40px;
+  align-self: center;
 }
