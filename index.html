@@ -1,26 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AccessGo</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header>
-    <div class="header__card">
-      <div class="header__description">
-        <span class="header__logo">AccessGo</span>
-        <h1 class="header__section">Home</h1>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AccessGo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header__card">
+        <div class="header__description">
+          <span class="header__logo">AccessGo</span>
+          <h1 class="header__section">Home</h1>
+        </div>
+        <img src="./assets/bus-front.svg" alt="Bus" class="header__icon" />
       </div>
-      <img src="./assets/bus-front.svg" alt="Bus" class="header__icon">
-    </div>
-  </header>
-  <main>
-    <h2 class="greeting__text">
-      Good Morning, <br>John
-    </h2>
-    <a href="#trip" class="button plan__button">Plan a Trip</a>
-  </main>
-</body>
+    </header>
+    <main>
+      <h2 class="greeting__text">Good Morning, <br />John</h2>
+      <a href="#trip" class="button plan__button">Plan a Trip</a>
+      <div class="trip__card">
+        <h2 class="trip__text">Upcoming Trip</h2>
+        <div class="trip__details">
+          <p class="location__text">Library -> CECS</p>
+          <p class="time__text">12:00PM</p>
+        </div>
+      </div>
+    </main>
+  </body>
 </html>
