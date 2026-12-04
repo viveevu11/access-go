@@ -13,3 +13,86 @@ FONTS
   font-family: "Gidugu", sans-serif;
   font-weight: 500;
 }
+
+/*
+
+HEADER
+
+*/
+
+header {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.header__card {
+  display: flex;
+  background-color: #142F5B;
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  color: white;
+  justify-content: space-between;
+  padding: 24px 36px;
+}
+
+.header__description {
+  display: flex;
+  flex-direction: column;
+}
+
+.header__logo {
+  font-size: 48px;
+  letter-spacing: 2px;
+  text-decoration: 3px underline #FFBC04;
+  text-underline-offset: 12px;
+}
+
+.header__logo,
+.header__section,
+.greeting__text {
+  line-height: 0.9;
+}
+
+.header__section {
+  font-size: 64px;
+  margin-top: 8px;
+}
+
+img {
+  width: 80px;
+  color: white;
+  align-self: flex-end;
+}
+
+/*
+
+MAIN
+
+*/
+
+main {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.greeting__text, a {
+  font-size: 48px;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60px;
+  width: 100%;
+}
+
+.plan__button {
+  background-color: #017C70;
+  border: none;
+  text-decoration: none;
+  color: white;
+  border-radius: 12px;
+}
